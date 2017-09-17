@@ -1,0 +1,1 @@
+The following [link](http://weblog.jamisbuck.org/2006/10/18/skinny-controller-fat-model) has brilliant insight into how and where to keep the business logic in a rails application. It allows for DRYer code also. This project aims to adhere to these suggestions.
